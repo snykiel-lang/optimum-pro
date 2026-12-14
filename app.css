@@ -5094,6 +5094,76 @@ button.lifestyle-card:focus-visible {
 .stage-points:has(.point-card) {
   z-index: 6;
 }
+.home-product-image, .catalog-card-image, .menu-product-image {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.home-product-image {
+  padding: 9% 10% 8%;
+}
+.menu-product-image {
+  padding: 10px 10px 8px;
+}
+img.machine-img {
+  width: 100%;
+  height: calc(var(--machine, 1) * 100%);
+  object-fit: contain;
+  object-position: center bottom;
+  transform-origin: center bottom;
+}
+.home-product-image img.machine-img {
+  transform: none;
+}
+.home-product-card:hover .home-product-image img.machine-img {
+  transform: scale(1.03);
+}
+.about-cta {
+  min-height: min(92svh, 860px);
+}
+.about-cta .contact-hero-image {
+  opacity: 1;
+  animation: none;
+}
+.about-cta .contact-hero-copy h2 {
+  margin: 0;
+  font-family: "Mulish", sans-serif;
+  font-weight: 800;
+  font-size: clamp(46px, 5.4vw, 84px);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+.about-cta-logo {
+  display: inline-block;
+  margin-top: 34px;
+  opacity: 0.95;
+  transition: opacity 180ms ease;
+}
+.about-cta-logo:hover {
+  opacity: 1;
+}
+.about-cta-logo img {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+.about-cta .home-actions {
+  margin-top: 30px;
+}
+@media (max-width: 760px) {
+  .about-cta {
+    min-height: 760px;
+  }
+  .about-cta .contact-hero-copy h2 {
+    font-size: clamp(36px, 10.5vw, 52px);
+  }
+  .about-cta-logo img {
+    width: 170px;
+  }
+}
+.coming-soon-hero {
+  min-height: 100svh;
+}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
