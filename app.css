@@ -5164,6 +5164,17 @@ img.machine-img {
 .coming-soon-hero {
   min-height: 100svh;
 }
+@media (max-width: 600px) {
+  .hero-new-product {
+    min-height: 1050px;
+  }
+  .hero-new-product .hero-price {
+    top: 612px;
+  }
+  .hero-new-product .hero-copy {
+    top: 712px;
+  }
+}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
