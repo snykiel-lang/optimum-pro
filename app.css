@@ -5168,11 +5168,15 @@ img.machine-img {
   .hero-new-product {
     min-height: 1050px;
   }
+  .hero-new-product .hero-product {
+    top: 100px;
+    height: 440px;
+  }
   .hero-new-product .hero-price {
-    top: 612px;
+    top: 590px;
   }
   .hero-new-product .hero-copy {
-    top: 712px;
+    top: 720px;
   }
 }
 @property --tw-font-weight {
