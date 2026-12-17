@@ -5125,7 +5125,7 @@ img.machine-img {
   opacity: 1;
   animation: none;
 }
-.about-cta .contact-hero-copy h2 {
+.about-cta .contact-hero-copy .about-cta-title {
   margin: 0;
   font-family: "Mulish", sans-serif;
   font-weight: 800;
@@ -5154,7 +5154,7 @@ img.machine-img {
   .about-cta {
     min-height: 760px;
   }
-  .about-cta .contact-hero-copy h2 {
+  .about-cta .contact-hero-copy .about-cta-title {
     font-size: clamp(36px, 10.5vw, 52px);
   }
   .about-cta-logo img {
@@ -5177,6 +5177,25 @@ img.machine-img {
   }
   .hero-new-product .hero-copy {
     top: 720px;
+  }
+}
+.buy-hero {
+  min-height: min(100svh, 920px);
+}
+.language-switcher .nav-pill span {
+  letter-spacing: 0.04em;
+}
+.language-dropdown {
+  width: 170px;
+}
+.language-dropdown a strong {
+  display: inline-block;
+  min-width: 26px;
+  font-weight: 800;
+}
+@media (max-width: 900px) {
+  .language-dropdown {
+    width: 100%;
   }
 }
 @property --tw-font-weight {
